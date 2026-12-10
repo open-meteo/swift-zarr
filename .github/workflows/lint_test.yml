@@ -25,6 +25,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           submodules: true
+          persist-credentials: false
 
       # Remove this workaround and use swiftly-action on macOS once
       # https://github.com/vapor/swiftly-action/pull/8 is resolved and released.
@@ -75,6 +76,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           submodules: true
+          persist-credentials: false
 
       - uses: vapor/swiftly-action@v0.2
         with:
@@ -103,3 +105,5 @@ jobs:
           swift build
           -Xswiftc -strict-concurrency=complete
           -Xswiftc -warnings-as-errors
+permissions:
+  contents: read
