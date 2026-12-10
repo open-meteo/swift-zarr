@@ -12,4 +12,6 @@ github:
   controls:
     githubActionMustComeFromAuthorizedSources:
       trustedGithubActions:
-        - getplumber/*
+        - getplumber/plumber
+        - vapor/swiftly-action
+        - amannn/action-semantic-pull-request
